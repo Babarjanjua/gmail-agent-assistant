@@ -77,7 +77,13 @@ This project demonstrates modern AI agent architecture including tool usage, con
 
 ## System Architecture
 
-The application follows an agentic workflow:
+The application follows an agentic workflow built using LangGraph, external tools, memory checkpointing, and a Gradio interface.
+
+### Workflow Diagram
+
+![Workflow Diagram](assets/workflow_diagram.png)
+
+### High-Level Flow
 
 User Input
 ↓
